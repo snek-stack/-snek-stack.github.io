@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNEK | Веб-разработка и цифровые решения</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h2>SNEK<span>DEV</span></h2>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#products">Продукты</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#skills">Навыки</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate-slide-in">Создаю <span class="highlight">цифровые решения</span> будущего</h1>
+                <p class="animate-fade-in">Профессиональная веб-разработка, дизайн и цифровые продукты для вашего бизнеса</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn primary animate-fade-in-delay">Наши продукты</a>
+                    <a href="#contact" class="btn secondary animate-fade-in-delay-2">Связаться</a>
+                </div>
+            </div>
+            <div class="hero-image animate-float">
+                <div class="code-animation">
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;SNEK&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+  &lt;p&gt;Создаем цифровые решения&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Наши <span class="highlight">продукты</span></h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x200/6C63FF/FFFFFF?text=Веб-сайт" alt="Веб-сайт">
+                        <div class="product-overlay">
+                            <button class="btn primary">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Корпоративный сайт</h3>
+                        <p>Современный сайт для вашего бизнеса с адаптивным дизайном</p>
+                        <div class="product-price">
+                            <span class="price">от 15 000 ₽</span>
+                            <button class="btn secondary add-to-cart" data-product="Корпоративный сайт">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card animate-fade-in-up-delay">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x200/4A44C6/FFFFFF?text=Интернет-магазин" alt="Интернет-магазин">
+                        <div class="product-overlay">
+                            <button class="btn primary">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Интернет-магазин</h3>
+                        <p>Полнофункциональный онлайн-магазин с оплатой и доставкой</p>
+                        <div class="product-price">
+                            <span class="price">от 35 000 ₽</span>
+                            <button class="btn secondary add-to-cart" data-product="Интернет-магазин">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card animate-fade-in-up-delay-2">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x200/00eeff/000000?text=Веб-приложение" alt="Веб-приложение">
+                        <div class="product-overlay">
+                            <button class="btn primary">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Веб-приложение</h3>
+                        <p>Интерактивное приложение для управления бизнес-процессами</p>
+                        <div class="product-price">
+                            <span class="price">от 50 000 ₽</span>
+                            <button class="btn secondary add-to-cart" data-product="Веб-приложение">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x200/ff6b6b/FFFFFF?text=Мобильное+приложение" alt="Мобильное приложение">
+                        <div class="product-overlay">
+                            <button class="btn primary">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Мобильное приложение</h3>
+                        <p>Кроссплатформенное приложение для iOS и Android</p>
+                        <div class="product-price">
+                            <span class="price">от 70 000 ₽</span>
+                            <button class="btn secondary add-to-cart" data-product="Мобильное приложение">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card animate-fade-in-up-delay">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x200/4ecdc4/000000?text=Дизайн+UI/UX" alt="Дизайн UI/UX">
+                        <div class="product-overlay">
+                            <button class="btn primary">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Дизайн UI/UX</h3>
+                        <p>Интерфейсы и пользовательский опыт для цифровых продуктов</p>
+                        <div class="product-price">
+                            <span class="price">от 10 000 ₽</span>
+                            <button class="btn secondary add-to-cart" data-product="Дизайн UI/UX">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card animate-fade-in-up-delay-2">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x200/ffd166/000000?text=SEO+Оптимизация" alt="SEO Оптимизация">
+                        <div class="product-overlay">
+                            <button class="btn primary">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>SEO Оптимизация</h3>
+                        <p>Продвижение сайта в поисковых системах и увеличение трафика</p>
+                        <div class="product-price">
+                            <span class="price">от 5 000 ₽</span>
+                            <button class="btn secondary add-to-cart" data-product="SEO Оптимизация">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Наше <span class="highlight">портфолио</span></h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item animate-fade-in-up">
+                    <div class="portfolio-image">
+                        <img src="https://placehold.co/400x300/6C63FF/FFFFFF?text=Проект+1" alt="Проект 1">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Корпоративный сайт TechCorp</h3>
+                        <p>Современный сайт для технологической компании</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate-fade-in-up-delay">
+                    <div class="portfolio-image">
+                        <img src="https://placehold.co/400x300/4A44C6/FFFFFF?text=Проект+2" alt="Проект 2">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Интернет-магазин FashionShop</h3>
+                        <p>Онлайн-магазин одежды с интеграцией платежных систем</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate-fade-in-up-delay-2">
+                    <div class="portfolio-image">
+                        <img src="https://placehold.co/400x300/00eeff/000000?text=Проект+3" alt="Проект 3">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Веб-приложение TaskManager</h3>
+                        <p>Интерактивное приложение для управления задачами</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate-fade-in-up">
+                    <div class="portfolio-image">
+                        <img src="https://placehold.co/400x300/ff6b6b/FFFFFF?text=Проект+4" alt="Проект 4">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Мобильное приложение FitnessApp</h3>
+                        <p>Приложение для отслеживания фитнес-активности</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Мои <span class="highlight">навыки</span></h2>
+            <div class="skills-content">
+                <div class="skill-category animate-fade-in-up">
+                    <h3>Frontend Разработка</h3>
+                    <div class="skill-bar">
+                        <p>HTML/CSS <span>95%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar html-bar"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <p>JavaScript <span>90%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar js-bar"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <p>React <span>85%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar react-bar"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category animate-fade-in-up-delay">
+                    <h3>Backend Разработка</h3>
+                    <div class="skill-bar">
+                        <p>Node.js <span>85%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar node-bar"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <p>Python <span>80%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar python-bar"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <p>Database <span>90%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar db-bar"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category animate-fade-in-up-delay-2">
+                    <h3>Другие навыки</h3>
+                    <div class="skill-bar">
+                        <p>UI/UX Дизайн <span>85%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar design-bar"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <p>SEO <span>80%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar seo-bar"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <p>Тестирование <span>90%</span></p>
+                        <div class="progress">
+                            <div class="progress-bar testing-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Связаться <span class="highlight">со мной</span></h2>
+            <div class="contact-content">
+                <div class="contact-info animate-fade-in-up">
+                    <h3>Готовы начать проект?</h3>
+                    <p>Для быстрой связи и обсуждения проекта пишите мне в Telegram:</p>
+                    <div class="contact-method">
+                        <i class="fab fa-telegram"></i>
+                        <div>
+                            <h4>Telegram</h4>
+                            <p>@SNEKxEXCC24</p>
+                        </div>
+                    </div>
+                    <div class="telegram-note">
+                        <p><i class="fas fa-exclamation-circle"></i> Онлайн 24/7, отвечаю сразу!</p>
+                    </div>
+                </div>
+                <div class="contact-form animate-fade-in-up-delay">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваш Telegram (если есть)">
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Выберите интересующий продукт</option>
+                                <option value="website">Корпоративный сайт</option>
+                                <option value="shop">Интернет-магазин</option>
+                                <option value="app">Веб-приложение</option>
+                                <option value="mobile">Мобильное приложение</option>
+                                <option value="design">Дизайн UI/UX</option>
+                                <option value="seo">SEO Оптимизация</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Опишите ваш проект" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary">Отправить запрос</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="logo">
+                        <h2>SNEK<span>DEV</span></h2>
+                    </div>
+                    <p>Создание современных цифровых решений</p>
+                    <p>Telegram: <span class="highlight">@SNEKxEXCC24</span></p>
+                </div>
+                <div class="social-links">
+                    <a href="https://t.me/SNEKxEXCC24" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SNEK. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
